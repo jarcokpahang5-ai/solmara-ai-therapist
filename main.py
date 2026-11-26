@@ -1,6 +1,14 @@
 #!/usr/bin/env python3
-"""Your AI Therapist's Diagnosis — one-line entry for make.fun."""
+"""Emit the AI therapist's diagnosis line to standard output."""
 
-from entry_text import LINE
+import sys
 
-print(LINE)
+import entry_text
+
+
+def run():
+    sys.stdout.write(entry_text.LINE + "\n")
+
+
+if __name__ == "__main__":
+    run()
